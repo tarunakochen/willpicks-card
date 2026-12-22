@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://tarunakochen.github.io/willpicks-card/sitemap.xml
