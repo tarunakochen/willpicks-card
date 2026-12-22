@@ -29,7 +29,9 @@ input{width:100%;padding:14px;font-size:18px;border:1px solid #ddd;border-radius
 .cat[aria-pressed="true"]{background:#ee4d2d;border-color:#ee4d2d;color:#fff;font-weight:700}
 .count{color:#777;font-size:13px;margin:8px 2px 0}
 .card{position:relative;background:#fff;margin:14px 0;border-radius:16px;box-shadow:0 2px 10px #0001}
-.card-main{display:block;padding:18px 56px 18px 18px;text-decoration:none;color:#222}
+.card-main{display:flex;gap:14px;align-items:center;padding:14px 56px 14px 14px;text-decoration:none;color:#222}
+.thumb{width:84px;height:84px;object-fit:cover;border-radius:12px;background:#fff;flex:0 0 auto}
+.card-text{min-width:0}
 .card strong{font-size:17px}
 .card small{display:block;margin-top:6px;color:#555}
 .detail{position:absolute;top:12px;right:12px;width:36px;height:36px;border-radius:50%;background:#fff1e8;border:1px solid #ffd8c2;color:#c2410c;text-decoration:none;display:flex;align-items:center;justify-content:center;font-size:18px;font-weight:700}
@@ -47,8 +49,8 @@ input{width:100%;padding:14px;font-size:18px;border:1px solid #ddd;border-radius
 <nav class="cats" aria-label="商品分類"><button type="button" class="cat" data-cat="all" aria-pressed="true">全部</button><button type="button" class="cat" data-cat="charge" aria-pressed="false">3C充電</button><button type="button" class="cat" data-cat="beauty" aria-pressed="false">美容保養</button></nav>
 <p class="count" id="count"></p>
 <div id="list">
-<article class="card" data-cat="charge" data-search="anker maggo 磁吸行動電源 行動電源 手機沒電 剩一趴 找不到插座 充電"><a class="card-main" href="https://s.shopee.tw/5frHi1N7UC" rel="sponsored nofollow noopener"><strong>Anker MagGo 磁吸行動電源</strong><small>手機剩一趴找不到插座</small><span class="tags"><span class="tag">磁吸不擋鏡頭</span><span class="tag">15W磁吸補電</span><span class="tag">120g小包好帶</span></span></a><a class="detail" href="anker-maggo.html" aria-label="Anker MagGo 詳細介紹" title="詳細介紹">ⓘ</a></article>
-<article class="card" data-cat="beauty" data-search="foreo luna 4 play 潔面儀 洗臉機 臉油 洗臉 下班"><a class="card-main" href="https://s.shopee.tw/3Vmn83MAGu" rel="sponsored nofollow noopener"><strong>FOREO LUNA 4 play 潔面儀</strong><small>下班臉油油想快速洗臉</small><span class="tags"><span class="tag">矽膠軟刷頭</span><span class="tag">八段強度</span><span class="tag">防水小巧好帶</span></span></a><a class="detail" href="foreo-luna4play.html" aria-label="FOREO LUNA 4 play 詳細介紹" title="詳細介紹">ⓘ</a></article>
+<article class="card" data-cat="charge" data-search="anker maggo 磁吸行動電源 行動電源 手機沒電 剩一趴 找不到插座 充電"><a class="card-main" href="https://s.shopee.tw/5frHi1N7UC" rel="sponsored nofollow noopener"><img class="thumb" src="images/anker-maggo.svg" alt="Anker MagGo 磁吸行動電源實圖" width="84" height="84" loading="lazy"><span class="card-text"><strong>Anker MagGo 磁吸行動電源</strong><small>手機剩一趴找不到插座</small><span class="tags"><span class="tag">磁吸不擋鏡頭</span><span class="tag">15W磁吸補電</span><span class="tag">120g小包好帶</span></span></span></a><a class="detail" href="anker-maggo.html" aria-label="Anker MagGo 詳細介紹" title="詳細介紹">ⓘ</a></article>
+<article class="card" data-cat="beauty" data-search="foreo luna 4 play 潔面儀 洗臉機 臉油 洗臉 下班"><a class="card-main" href="https://s.shopee.tw/3Vmn83MAGu" rel="sponsored nofollow noopener"><img class="thumb" src="images/foreo-luna4play.svg" alt="FOREO LUNA 4 play 潔面儀實圖" width="84" height="84" loading="lazy"><span class="card-text"><strong>FOREO LUNA 4 play 潔面儀</strong><small>下班臉油油想快速洗臉</small><span class="tags"><span class="tag">矽膠軟刷頭</span><span class="tag">八段強度</span><span class="tag">防水小巧好帶</span></span></span></a><a class="detail" href="foreo-luna4play.html" aria-label="FOREO LUNA 4 play 詳細介紹" title="詳細介紹">ⓘ</a></article>
 </div>
 <p class="empty" id="empty" hidden>找不到這個商品，換個關鍵字慢慢挑。</p>
 </main>
