@@ -1,13 +1,51 @@
-<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>買對了嗎｜商品卡</title><style>body{font-family:system-ui;margin:0;background:#fff7f2;color:#222}main{max-width:640px;margin:auto;padding:24px}h1{font-size:28px}.note{color:#666;font-size:13px}input{width:100%;padding:14px;font-size:18px;border:1px solid #ddd;border-radius:12px;box-sizing:border-box}.card{display:block;background:#fff;margin:14px 0;padding:18px;border-radius:16px;text-decoration:none;color:#222;box-shadow:0 2px 10px #0001}.code{color:#ee4d2d;font-weight:700}</style></head><body><main><h1>買對了嗎｜商品卡</h1><p>輸入影片裡的編號，找同款，慢慢挑。</p><p class="note">本頁連結可能讓我們取得推廣收益，不影響你的購買價格。</p><input id="q" placeholder="搜尋編號或商品，例如 001"><div id="list"></div></main><script>
-const items=[
-["001","Anker MagGo 磁吸行動電源","手機剩一趴找不到插座","https://s.shopee.tw/5frHi1N7UC"],
-["002","FOREO LUNA 4 play 潔面儀","下班臉油油想快速洗臉","https://s.shopee.tw/3Vmn83MAGu"],
-["003","KINYO 智能恆溫暖杯墊","咖啡忙完就涼了","https://s.shopee.tw/115S9Qx1ea"],
-["004","Panasonic EH-NE6L 吹風機","長頭髮吹到手痠還沒乾","https://s.shopee.tw/3g6EDWYfhe"],
-["005","Suitu 吸塵器","家裡灰塵清不完","https://s.shopee.tw/2BHQQi7Z4v"],
-["006","HEALTHPIT 循環扇","房間悶熱吹不到","https://s.shopee.tw/AKd89jygjZ"],
-["007","DREAM TREND 整髮器","出門前頭髮不聽話","https://s.shopee.tw/8VBTyO4VWa"]];
-const list=document.getElementById('list'),q=document.getElementById('q');
-function render(){const s=q.value.trim();list.innerHTML=items.filter(x=>!s||x.join(' ').includes(s)).map(x=>`<a class="card" href="${x[3]}"><span class="code">${x[0]}</span> ${x[1]}<br><small>${x[2]}</small></a>`).join('')||'<p>找不到這個編號，慢慢挑別的。</p>'}
-q.oninput=render;render();
-</script></body></html>
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>買對了嗎｜商品卡</title>
+<meta name="description" content="買對了嗎商品卡：用商品名或生活痛點搜尋實測好物同款，慢慢挑、不踩雷。">
+<style>
+body{font-family:system-ui,-apple-system,"PingFang TC","Microsoft JhengHei",sans-serif;margin:0;background:#fff7f2;color:#222}
+main{max-width:640px;margin:auto;padding:24px}
+h1{font-size:28px;margin:0 0 8px}
+.note{color:#666;font-size:13px}
+input{width:100%;padding:14px;font-size:18px;border:1px solid #ddd;border-radius:12px;box-sizing:border-box;background:#fff}
+.card{display:block;background:#fff;margin:14px 0;padding:18px;border-radius:16px;text-decoration:none;color:#222;box-shadow:0 2px 10px #0001}
+.card strong{font-size:17px}
+.card small{display:block;margin-top:6px;color:#555}
+.empty{color:#666;padding:16px 4px}
+</style>
+</head>
+<body>
+<main>
+<h1>買對了嗎｜商品卡</h1>
+<p>搜尋商品名，或你遇到的生活痛點，找同款，慢慢挑。</p>
+<p class="note">本頁連結可能讓我們取得推廣收益，不影響你的購買價格。</p>
+<input id="q" type="search" placeholder="搜尋商品或痛點，例如：暖杯墊、咖啡涼了" aria-label="搜尋商品或痛點">
+<div id="list">
+<a class="card" href="https://s.shopee.tw/5frHi1N7UC" data-search="anker maggo 磁吸行動電源 行動電源 手機沒電 剩一趴 找不到插座 充電"><strong>Anker MagGo 磁吸行動電源</strong><small>手機剩一趴找不到插座</small></a>
+<a class="card" href="https://s.shopee.tw/3Vmn83MAGu" data-search="foreo luna 4 play 潔面儀 洗臉機 臉油 洗臉 下班"><strong>FOREO LUNA 4 play 潔面儀</strong><small>下班臉油油想快速洗臉</small></a>
+<a class="card" href="https://s.shopee.tw/115S9Qx1ea" data-search="kinyo 智能恆溫暖杯墊 暖杯墊 咖啡涼了 咖啡 恆溫 保溫"><strong>KINYO 智能恆溫暖杯墊</strong><small>咖啡忙完就涼了</small></a>
+<a class="card" href="https://s.shopee.tw/3g6EDWYfhe" data-search="panasonic eh-ne6l 吹風機 長頭髮 吹到手痠 頭髮沒乾"><strong>Panasonic EH-NE6L 吹風機</strong><small>長頭髮吹到手痠還沒乾</small></a>
+<a class="card" href="https://s.shopee.tw/2BHQQi7Z4v" data-search="suitu 吸塵器 灰塵 清潔 打掃"><strong>Suitu 吸塵器</strong><small>家裡灰塵清不完</small></a>
+<a class="card" href="https://s.shopee.tw/AKd89jygjZ" data-search="healthpit 循環扇 風扇 房間悶熱 吹不到 通風"><strong>HEALTHPIT 循環扇</strong><small>房間悶熱吹不到</small></a>
+<a class="card" href="https://s.shopee.tw/8VBTyO4VWa" data-search="dream trend 整髮器 頭髮不聽話 出門前 造型"><strong>DREAM TREND 整髮器</strong><small>出門前頭髮不聽話</small></a>
+</div>
+<p class="empty" id="empty" hidden>找不到這個商品，換個關鍵字慢慢挑。</p>
+</main>
+<script>
+const q=document.getElementById('q'),cards=[...document.querySelectorAll('.card')],empty=document.getElementById('empty');
+q.addEventListener('input',()=>{
+  const s=q.value.trim().toLowerCase();
+  let shown=0;
+  for(const card of cards){
+    const hit=!s||card.textContent.toLowerCase().includes(s)||card.dataset.search.toLowerCase().includes(s);
+    card.hidden=!hit;
+    if(hit)shown++;
+  }
+  empty.hidden=shown>0;
+});
+</script>
+</body>
+</html>
