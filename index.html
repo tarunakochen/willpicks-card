@@ -29,21 +29,22 @@ input{width:100%;padding:14px;font-size:18px;border:1px solid #ddd;border-radius
 .cat[aria-pressed="true"]{background:#ee4d2d;border-color:#ee4d2d;color:#fff;font-weight:700}
 .count{color:#777;font-size:13px;margin:8px 2px 0}
 .card{position:relative;background:#fff;margin:14px 0;border-radius:16px;box-shadow:0 2px 10px #0001}
-.card-main{display:flex;gap:14px;align-items:center;padding:14px 56px 14px 14px;text-decoration:none;color:#222}
+.card-main{display:flex;gap:14px;align-items:center;padding:14px 68px 14px 14px;text-decoration:none;color:#222}
 .thumb{width:84px;height:84px;object-fit:contain;border-radius:50%;background:#fff;border:1px solid #f3e2d8;box-sizing:border-box;flex:0 0 auto}
 .card-text{min-width:0}
 .card strong{font-size:17px}
 .card small{display:block;margin-top:6px;color:#555}
-.detail{position:absolute;top:12px;right:12px;width:36px;height:36px;border-radius:50%;background:#fff1e8;border:1px solid #ffd8c2;color:#c2410c;text-decoration:none;display:flex;align-items:center;justify-content:center;font-size:18px;font-weight:700}
-.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
-.tag{font-size:12px;line-height:1;padding:6px 9px;border-radius:999px;background:#fff1e8;color:#c2410c;border:1px solid #ffd8c2}
+.detail{position:absolute;top:50%;right:14px;transform:translateY(-50%);width:42px;height:42px;border-radius:50%;background:#ee4d2d;border:2px solid #fff;box-shadow:0 3px 10px #ee4d2d55;color:#fff;text-decoration:none;display:flex;align-items:center;justify-content:center;font-size:21px;font-weight:700;z-index:1}
+.detail:focus-visible{outline:3px solid #fdba74;outline-offset:2px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px;max-height:54px;overflow:hidden}
+.tag{font-size:12px;line-height:1;padding:6px 9px;border-radius:999px;background:#fff1e8;color:#c2410c;border:1px solid #ffd8c2;white-space:nowrap;max-width:100%;box-sizing:border-box;overflow:hidden;text-overflow:ellipsis}
 .empty{color:#666;padding:16px 4px}
 </style>
 </head>
 <body>
 <main>
 <h1>買對了嗎｜商品卡</h1>
-<p>搜尋商品名，或你遇到的生活痛點，找同款，慢慢挑。點卡片看蝦皮，點右上角 ⓘ 看詳細介紹。</p>
+<p>搜尋商品名，或你遇到的生活痛點，找同款，慢慢挑。點卡片看蝦皮，點右側 ⓘ 看詳細介紹。</p>
 <p class="note">本頁連結可能讓我們取得推廣收益，不影響你的購買價格。</p>
 <input id="q" type="search" placeholder="搜尋商品或痛點，例如：行動電源、洗臉" aria-label="搜尋商品或痛點">
 <nav class="cats" aria-label="商品分類"><button type="button" class="cat" data-cat="all" aria-pressed="true">全部</button><button type="button" class="cat" data-cat="charge" aria-pressed="false">3C充電</button><button type="button" class="cat" data-cat="beauty" aria-pressed="false">美容保養</button></nav>
