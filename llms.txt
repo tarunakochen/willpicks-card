@@ -14,5 +14,7 @@
 
 - [recolte Cordless Bonne 無線食物調理機](https://tarunakochen.github.io/willpicks-card/recolte-bonne.html): 切洋蔥切到流淚；切碎攪拌碎冰一台包、無線不佔檯面、玻璃調理杯看得見。
 
+- [BRISA 自動洗手機](https://tarunakochen.github.io/willpicks-card/brisa-soap.html): 煮飯手油油的還要壓瓶子；伸手出泡不用壓、管路自動清洗、電量直接顯示。
+
 ## 商品卡
 - [商品卡](https://tarunakochen.github.io/willpicks-card/): 用商品名或生活痛點搜尋同款。
