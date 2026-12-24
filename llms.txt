@@ -16,5 +16,7 @@
 
 - [BRISA 自動洗手機](https://tarunakochen.github.io/willpicks-card/brisa-soap.html): 煮飯手油油的還要壓瓶子；伸手出泡不用壓、管路自動清洗、電量直接顯示。
 
+- [Acer OHR572 睡眠耳機](https://tarunakochen.github.io/willpicks-card/acer-ohr572.html): 側睡戴耳機耳朵痛；豆形貼耳不凸出、翻身也不壓耳、電量直接顯示。
+
 ## 商品卡
 - [商品卡](https://tarunakochen.github.io/willpicks-card/): 用商品名或生活痛點搜尋同款。
